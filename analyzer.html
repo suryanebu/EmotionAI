@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Analyzer | EmotionAI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <div id="loader"></div>
+</head>
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">EmotionAI</h2>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="analyzer.html" class="active">Analyzer</a></li>
+
+                <li><a href="dashboard.html">Dashboard</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Analyzer -->
+
+    <section class="features">
+
+        <h2>Emotion Analyzer</h2>
+
+        <div class="card" style="max-width:700px;margin:auto;">
+
+            <label>Select Your Mood</label>
+
+            <select id="mood">
+
+                <option value="">Choose Mood</option>
+
+                <option>😊 Happy</option>
+
+                <option>😔 Sad</option>
+
+                <option>😡 Angry</option>
+
+                <option>😰 Stressed</option>
+
+                <option>😴 Tired</option>
+
+                <option>🤩 Excited</option>
+
+            </select>
+
+            <br><br>
+
+            <label>What is your goal today?</label>
+
+            <input
+                type="text"
+                id="goal"
+                placeholder="Example : Complete Web Development Project">
+
+            <br><br>
+
+            <button onclick="analyzeEmotion()" class="btn">
+                Analyze Emotion
+            </button>
+
+            <br><br>
+
+            <h3>AI Recommendation</h3>
+
+            <textarea
+                id="result"
+                rows="8"
+                readonly
+                placeholder="Your AI suggestion will appear here...">
+            </textarea>
+
+            <br><br>
+
+            <button onclick="copyResult()" class="btn">
+                Copy Result
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+
+            © 2026 EmotionAI | Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

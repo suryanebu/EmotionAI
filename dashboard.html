@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | EmotionAI</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<div id="loader"></div>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">EmotionAI</h2>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="analyzer.html">Analyzer</a></li>
+
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+
+            </ul>
+
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Dashboard -->
+
+    <section class="features">
+
+        <h2>Your Emotion Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>😊 Current Mood</h3>
+
+                <p id="currentMood">
+                    No mood selected yet.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🎯 Today's Goal</h3>
+
+                <p id="todayGoal">
+                    No goal added.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>💡 AI Suggestion</h3>
+
+                <p id="aiSuggestion">
+                    Analyze your emotion to receive AI recommendations.
+                </p>
+
+            </div>
+
+        </div>
+
+        <br><br>
+
+        <div style="text-align:center;">
+
+            <button class="btn" onclick="loadData()">
+                Refresh Dashboard
+            </button>
+
+            <button class="btn" onclick="clearData()">
+                Clear Data
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 EmotionAI | Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        window.onload = loadData;
+
+    </script>
+;
+
+</body>
+</html>
